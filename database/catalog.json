@@ -1,0 +1,217 @@
+{
+  "ALIGHTMOTION": [
+    "private"
+  ],
+  "APPLE MUSIC": [
+    "famplan",
+    "indplan"
+  ],
+  "BLACKBOX AI": [
+    "private"
+  ],
+  "BSTATION": [
+    "sharing",
+    "private"
+  ],
+  "CAMSCANNER": [
+    "sharing"
+  ],
+  "CANVA": [
+    "member",
+    "designer",
+    "education"
+  ],
+  "CAPCUT": [
+    "sharing",
+    "private"
+  ],
+  "CATCHPLAY": [
+    "sharing"
+  ],
+  "CHRUNCHYROLL": [
+    "sharing",
+    "private"
+  ],
+  "CHATGPT": [
+    "sharing 3u",
+    "5u",
+    "8u",
+    "private"
+  ],
+  "DAZZCAM": [
+    "sharing"
+  ],
+  "DISNEY": [
+    "sharing 6u",
+    "private"
+  ],
+  "DRAKORID": [
+    "sharing"
+  ],
+  "DRAMABOX": [
+    "sharing"
+  ],
+  "DUOLINGO": [
+    "famplan",
+    "indplan"
+  ],
+  "FIZZO": [
+    "sharing"
+  ],
+  "GAGAOOLALA": [
+    "sharing"
+  ],
+  "GEMINI": [
+    "member"
+  ],
+  "GROK AI": [
+    "private"
+  ],
+  "HBO MAX": [
+    "sharing standar",
+    "sharing ultimate",
+    "private standar",
+    "private ultimate"
+  ],
+  "ILOVEPDF": [
+    "sharing"
+  ],
+  "IQIYI": [
+    "sharing standar",
+    "sharing premium",
+    "antilimit",
+    "private premium"
+  ],
+  "LIGHTROOM": [
+    "sharing"
+  ],
+  "LOKLOK": [
+    "sharing basic",
+    "sharing standar",
+    "private basic",
+    "private standar"
+  ],
+  "MANGO TV": [
+    "sharing vip",
+    "sharing svip"
+  ],
+  "MEITU VIP+": [
+    "sharing",
+    "private"
+  ],
+  "MELOLO": [
+    "sharing"
+  ],
+  "MOVIEBOX": [
+    "sharing"
+  ],
+  "MS365": [
+    "famplan"
+  ],
+  "PICSART": [
+    "sharing",
+    "private"
+  ],
+  "POLARR": [
+    "sharing"
+  ],
+  "PRIME": [
+    "sharing 4u",
+    "antilimit 3u",
+    "private"
+  ],
+  "QUILLBOT": [
+    "sharing",
+    "private"
+  ],
+  "QUIZLET": [
+    "sharing"
+  ],
+  "REELSHORT": [
+    "sharing"
+  ],
+  "SCRIBD": [
+    "sharing",
+    "private"
+  ],
+  "SPOTIFY": [
+    "famplan",
+    "indplan"
+  ],
+  "VIKI": [
+    "sharing",
+    "private"
+  ],
+  "VIU": [
+    "private anlim"
+  ],
+  "VPN": [
+    "sharing",
+    "private"
+  ],
+  "VSCO": [
+    "sharing andro",
+    "sharing ios"
+  ],
+  "WATTPAD": [
+    "sharing"
+  ],
+  "WINK": [
+    "private"
+  ],
+  "YOUKU": [
+    "sharing",
+    "private"
+  ],
+  "YOUTUBE": [
+    "famplan",
+    "indplan"
+  ],
+  "ZOOM": [
+    "private"
+  ],
+  "WETV": [
+    "sharing 6u",
+    "anlim 3u",
+    "private"
+  ],
+  "AIO DRAMA": [
+    "sharing"
+  ],
+  "NETFLIX": [
+    "1p1u",
+    "1p2u",
+    "semiprivate",
+    "antilimit",
+    "private"
+  ],
+  "LEONARDO AI": [
+    "private"
+  ],
+  "PERPLEXITY": [
+    "private"
+  ],
+  "WPS": [
+    "sharing",
+    "private"
+  ],
+  "VIDIO": [
+    "sharing alldev",
+    "private alldev",
+    "sharing mobile only",
+    "private mobile only"
+  ],
+  "GRAMMARLY": [
+    "sharing",
+    "private"
+  ],
+  "DRAMAWAVE": [
+    "sharing"
+  ],
+  "NETSHORT": [
+    "sharing"
+  ],
+  "SHORTMAX": [
+    "sharing"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "1 hari",
+    "days": 1
+  },
+  {
+    "name": "2 hari",
+    "days": 2
+  },
+  {
+    "name": "3 hari",
+    "days": 3
+  },
+  {
+    "name": "4 hari",
+    "days": 4
+  },
+  {
+    "name": "5 hari",
+    "days": 5
+  },
+  {
+    "name": "6 hari",
+    "days": 6
+  },
+  {
+    "name": "7 hari",
+    "days": 7
+  },
+  {
+    "name": "14 hari",
+    "days": 14
+  },
+  {
+    "name": "1 bulan",
+    "days": 25
+  },
+  {
+    "name": "2 bulan",
+    "days": 50
+  },
+  {
+    "name": "3 bulan",
+    "days": 75
+  },
+  {
+    "name": "4 bulan",
+    "days": 100
+  },
+  {
+    "name": "5 bulan",
+    "days": 125
+  },
+  {
+    "name": "6 bulan",
+    "days": 130
+  },
+  {
+    "name": "1 tahun",
+    "days": 300
+  }
+]
